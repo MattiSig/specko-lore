@@ -10,7 +10,7 @@ Specko keeps product knowledge alongside code without requiring an application r
 | [Knowledge](specs/knowledge.md) | Markdown, headings, links and requirement references | Enforced authoring schema |
 | [Git](specs/git.md) | Manual checkpoints, working trees, sync and exact lookups | Automatic hooks and rewrite mapping |
 | [Merge](specs/merge.md) | Fast-forward sync and manual Git reconciliation | Structural and assisted merges |
-| [Deployment](specs/deploy.md) | Environment branches, repeat suppression and rollback | Automatic rollout events and publication controls |
+| [Deployment](specs/deploy.md) | Environment branches, rollback and [independent publication](specs/publication.md) | Automatic rollout events, scheduling and audience approvals |
 | [Query](specs/query.md) | Search, context, read, related, local embeddings and restricted help retrieval | Hosted chat and entitlement-aware answers |
 | [Updates](specs/updates.md) | Synthetic [timeline](changes/timeline.json) for design examples | Generated briefings and What's New |
 
