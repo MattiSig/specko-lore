@@ -14,7 +14,7 @@ Specko keeps product knowledge alongside code without requiring an application r
 | [Query](specs/query.md) | Search, context, read, related, local embeddings and restricted help retrieval | Hosted chat and entitlement-aware answers |
 | [Updates](specs/updates.md) | Synthetic [timeline](changes/timeline.json) for design examples | Generated briefings and What's New |
 
-The draft specs describe intended behavior. Tests and reviewed code establish what exists. The [roadmap](roadmap/README.md) lists product ideas without delivery commitments. See [storage](decisions/001-storage.md), [rollout](decisions/002-release.md) and [identity](decisions/003-projects.md) for design rationale.
+The draft specs describe intended behavior. Tests and reviewed code establish what exists. The [roadmap](roadmap/README.md) lists product ideas without delivery commitments. See [storage](decisions/001-storage.md), [rollout](decisions/002-release.md) [identity](decisions/003-projects.md) and [external workspaces](decisions/004-storage.md) for design rationale.
 
 ## How does Specko handle multiple repositories?
 
