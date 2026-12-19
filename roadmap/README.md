@@ -13,3 +13,4 @@ Prioritize review and merge, then the reading workspace and support integrations
 | [Review and merge](review.md) | Resolve editorial changes independently | Correct one paragraph without rerunning the application build |
 | [Reading and planning](workspace.md) | Browse and plan in a versioned workspace | A reader can compare a feature branch with production |
 | [Support and publishing](support.md) | Bring reviewed knowledge to users and feedback to engineering | A withdrawal prevents a pending customer follow-up |
+| [GitHub App](github-app.md) | Use private knowledge from hosted agents without a machine-wide Git login | An agent resolves knowledge for an exact app revision using only the selected repositories |
