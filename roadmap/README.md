@@ -15,6 +15,6 @@ Prioritize review and merge, then the reading workspace and support integrations
 | [Support and publishing](support.md) | Bring reviewed knowledge to users and feedback to engineering | A withdrawal prevents a pending customer follow-up |
 | [GitHub App](github-app.md) | Use private knowledge from hosted agents without a machine-wide Git login | An agent resolves knowledge for an exact app revision using only the selected repositories |
 
-## To be decided
+## Decided · Specko Sync
 
-[Should merging an application PR integrate its reviewed Lore changes?](review.md#one-review-for-code-and-lore) Decide whether Specko Core should support this through a GitHub App, CI or an explicit local command, and when separate Lore review is required.
+[Server-side coordination](../decisions/005-sync.md) is in development. Keep separate Git repositories and ship the self-hosted GitHub integration as open source. [One review for code and Lore](review.md#one-review-for-code-and-lore) defines the acceptance checks.
