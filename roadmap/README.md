@@ -14,3 +14,7 @@ Prioritize review and merge, then the reading workspace and support integrations
 | [Reading and planning](workspace.md) | Browse and plan in a versioned workspace | A reader can compare a feature branch with production |
 | [Support and publishing](support.md) | Bring reviewed knowledge to users and feedback to engineering | A withdrawal prevents a pending customer follow-up |
 | [GitHub App](github-app.md) | Use private knowledge from hosted agents without a machine-wide Git login | An agent resolves knowledge for an exact app revision using only the selected repositories |
+
+## To be decided
+
+[Should merging an application PR integrate its reviewed Lore changes?](review.md#one-review-for-code-and-lore) Decide whether Specko Core should support this through a GitHub App, CI or an explicit local command, and when separate Lore review is required.
