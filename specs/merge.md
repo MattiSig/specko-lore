@@ -36,3 +36,10 @@ MRG-03, MRG-05 — Correct a conflicted help paragraph after code CI passes. The
 ### Pilot verification
 
 Use two disposable repositories. Approve a feature, change a different component on Lore main and squash-merge the application PR. Check the first-parent binding, the unrelated file and the result of a repeated delivery. Repeat with a changed approval pair and a conflicting target file. Both should leave the target unchanged. Restart after enqueueing a delivery. Verify a successful rollout separately, then replay an old deployment. See the [operator guide](https://github.com/MattiSig/specko/blob/87cce29b21df73f0c0b4be78d111a488faacac06/docs/sync.md) for setup and recovery.
+
+## Self-hosted installation
+
+- [MRG-09] A personal account may register a private GitHub App from a trusted HTTPS origin. Confirm the configured owner, selected-repository installation and access to the configured repository IDs. Keep registration secrets on private persistent storage. Do not copy them into the repositories.
+- [MRG-10] Applications sharing a Lore repository and an authorization boundary may share one installation. Route signed deliveries by numeric repository ID to separate durable queues. Separate Markdown scopes by component. Keep hosted MCP read-only and require a distinct credential to approve changes.
+
+Verify the [hosted setup](https://github.com/MattiSig/specko/blob/b9882f56aeca07841db2bf3438333ba2d75402f8/docs/sync.md#railway-and-github-app-registration) with two components. Reject a callback without matching browser state, an invalid signature and requests without the appropriate token. Send a merge for the second application and check that only its queue receives it. Restart with the same volume and verify the installation persists.

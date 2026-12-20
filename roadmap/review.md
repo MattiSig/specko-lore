@@ -10,7 +10,7 @@ Verify by editing two unrelated requirements, then proposing incompatible expiry
 
 **Decided.** [Specko Sync](../decisions/005-sync.md) coordinates application PRs and their reviewed Lore changes through GitHub App events. The reviewer can inspect and approve the precise pair privately without opening another PR. A team can retain manual Lore review by leaving Sync disabled. Shared changes that cross component boundaries require explicit reconciliation.
 
-Test the integration with two applications sharing a private Lore repository, using one isolated service per pair.
+Test the integration with two applications sharing a private Lore repository, using separate component queues and disjoint file scopes.
 
 - Review a specific application head and Lore revision. A later edit must invalidate the affected approval. A public PR must reveal no private content, links or repository identifiers.
 - Squash-merge one PR. Bind only its approved change to the final application SHA on Lore's first-parent history. Leave the other application's pending edits untouched. Deliver the event twice and verify a single binding.
