@@ -24,3 +24,15 @@ Resolve editorial conflicts without restarting a successful application build.
 MRG-01, MRG-02 — Two agents change a 24-hour timeout to 12 and 48 hours. Show both alternatives. A third edit to an unrelated runbook survives either resolution.
 
 MRG-03, MRG-05 — Correct a conflicted help paragraph after code CI passes. The knowledge check updates on the same SHA. Verify the app workflow did not run again under the pilot CI configuration.
+
+## Server-side coordination
+
+[Decision 005](../decisions/005-sync.md) keeps the repositories independent. The open-source Sync pilot adds the following requirements.
+
+- [MRG-06] Resolve a same-repository application PR and matching Lore branch on demand. A private reviewer approves the exact code head, Lore merge base and Lore head. Scope approval to the configured project, component, repositories and PR. A changed pair requires new approval. Keep the comparison and approval out of the application repository.
+- [MRG-07] Accept a merge event only from the configured installation and verify the merged PR against GitHub. Copy only approved Markdown changes to current Lore, preserve unrelated files and include a first-parent checkpoint for the final application SHA. Never force a branch update. Reject concurrent edits to the same file, mixed components and unsupported changes. A replay must not add another binding.
+- [MRG-08] Save accepted deliveries before acknowledging them. Recover across restarts, retry temporary failures with backoff and retain failures for operator review. Only a separate verified successful deployment may move the configured environment to its exact checkpoint. Never publish help on merge.
+
+### Pilot verification
+
+Use two disposable repositories. Approve a feature, change a different component on Lore main and squash-merge the application PR. Check the first-parent binding, the unrelated file and the result of a repeated delivery. Repeat with a changed approval pair and a conflicting target file. Both should leave the target unchanged. Restart after enqueueing a delivery. Verify a successful rollout separately, then replay an old deployment. See the [operator guide](https://github.com/MattiSig/specko/blob/87cce29b21df73f0c0b4be78d111a488faacac06/docs/sync.md) for setup and recovery.

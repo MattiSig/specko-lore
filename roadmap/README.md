@@ -14,3 +14,7 @@ Prioritize review and merge, then the reading workspace and support integrations
 | [Reading and planning](workspace.md) | Browse and plan in a versioned workspace | A reader can compare a feature branch with production |
 | [Support and publishing](support.md) | Bring reviewed knowledge to users and feedback to engineering | A withdrawal prevents a pending customer follow-up |
 | [GitHub App](github-app.md) | Use private knowledge from hosted agents without a machine-wide Git login | An agent resolves knowledge for an exact app revision using only the selected repositories |
+
+## Decided · Specko Sync
+
+[Server-side coordination](../decisions/005-sync.md) is in development. Keep separate Git repositories and ship the self-hosted GitHub integration as open source. [One review for code and Lore](review.md#one-review-for-code-and-lore) defines the acceptance checks.
